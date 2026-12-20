@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Braemac Summer Camp 2027 | Join the Waitlist</title>
+<meta name="description" content="Braemac Coaching Summer Camp 2027 in Halifax. Off-ice Athlete Days May to July, then an August camp on the ice. Join the waitlist to hear first when registration opens.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #06110B; --panel: #0A1B12; --card: #0F2719; --line: #1B3B28; --line2: #2E5A40;
+  --text: #E9F2EC; --soft: #C4D8CB; --muted: #A6BFAF; --label: #94B0A0; --accent: #2BC46E; --hover: #6EE3A2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55; }
+a { color: var(--accent); }
+a:hover { color: var(--hover); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.display { font-family: Oswald, sans-serif; text-transform: uppercase; color: #fff; }
+.eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.band { background: var(--panel); border-top: 1px solid #163322; border-bottom: 1px solid #163322; }
+section { padding: 88px 0; }
+h2.display { font-weight: 600; font-size: 44px; line-height: 1.05; margin: 0 0 12px; }
+.lead { margin: 0 0 44px; color: var(--muted); max-width: 640px; }
+.btn { display: inline-block; text-decoration: none; padding: 16px 26px; border-radius: 8px; text-align: center; border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.btn-primary { background: var(--accent); color: var(--bg); }
+.btn-primary:hover { background: var(--hover); color: var(--bg); }
+.btn-ghost { color: #fff; border: 1.5px solid var(--line2); background: transparent; }
+.btn-ghost:hover { color: #fff; border-color: var(--accent); }
+header.top { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding-top: 24px; padding-bottom: 24px; }
+.logo { font-family: Oswald, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.08em; color: var(--accent); text-decoration: none; }
+.hero { padding: 48px 0 80px; }
+.hero h1 { font-weight: 700; font-size: clamp(46px, 6.5vw, 84px); line-height: 0.98; margin: 20px 0 28px; max-width: 900px; }
+.hero p { font-size: 20px; max-width: 640px; margin: 0 0 40px; color: var(--soft); }
+.ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 56px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.facts div { background: var(--panel); padding: 20px 22px; }
+.facts small { display: block; font-size: 13px; color: var(--label); text-transform: uppercase; letter-spacing: 0.08em; }
+.facts strong { color: #fff; font-weight: 600; }
+.grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.topic { background: var(--card); border-radius: 12px; padding: 28px; }
+.topic .num { font-family: Oswald, sans-serif; font-size: 32px; color: var(--accent); margin-bottom: 10px; }
+.topic h3 { margin: 0 0 8px; font-size: 19px; color: #fff; }
+.topic p { margin: 0; color: var(--muted); font-size: 16px; }
+.why { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.why .copy { flex: 999 1 420px; min-width: 0; }
+.why .copy p { margin: 0 0 16px; color: var(--soft); font-size: 18px; }
+.why .quote { flex: 1 1 280px; background: var(--card); border: 1.5px solid var(--accent); border-radius: 14px; padding: 30px; font-family: Oswald, sans-serif; text-transform: uppercase; font-size: 30px; line-height: 1.1; color: #fff; }
+.why .quote span { color: var(--accent); }
+.formwrap { max-width: 720px; margin: 0 auto; padding: 88px 24px 96px; }
+.formwrap > h2, .formwrap > p { text-align: center; }
+.formwrap > p { margin: 0 0 40px; color: var(--muted); }
+form { display: flex; flex-direction: column; gap: 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 32px; }
+.field { display: flex; flex-direction: column; gap: 8px; }
+.row { display: flex; flex-wrap: wrap; gap: 20px; }
+.row .field { flex: 1 1 220px; }
+label.lbl, legend.lbl { font-weight: 600; font-size: 15px; padding: 0; }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.choice { display: flex; gap: 10px; align-items: flex-start; color: var(--soft); font-size: 16px; cursor: pointer; }
+.choice input { margin-top: 5px; accent-color: var(--accent); }
+.hint { font-size: 14px; color: var(--label); margin-top: -4px; }
+input[type=text], input[type=email], input[type=tel], select, textarea {
+  font: inherit; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--line2); background: var(--bg); color: #fff; width: 100%;
+}
+textarea { min-height: 96px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+button[type=submit] { background: var(--accent); color: var(--bg); font: inherit; font-weight: 600; font-size: 17px; border: 0; border-radius: 8px; padding: 16px 24px; cursor: pointer; }
+button[type=submit]:disabled { opacity: 0.6; cursor: wait; }
+.note { margin: 0; font-size: 14px; color: var(--label); text-align: center; }
+.msg { display: none; border-radius: 12px; padding: 20px 24px; margin-bottom: 20px; text-align: center; font-weight: 600; }
+.msg.ok { display: block; background: var(--card); border: 1.5px solid var(--accent); color: #fff; }
+.msg.bad { display: block; background: #2a1210; border: 1.5px solid #F26B5B; color: #F7A096; }
+footer { border-top: 1px solid #163322; }
+footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: var(--label); }
+@media (max-width: 600px) { section { padding: 64px 0; } h2.display { font-size: 34px; } form { padding: 22px; } }
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="logo" href="#">BRAEMAC COACHING</a>
+  <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Summer 2027 &middot; Halifax</div>
+      <h1 class="display">Braemac Summer Camp</h1>
+      <p>A summer built to make players better without living on the ice. Off-ice Athlete Days from May to July, then an August camp back on the ice to put it all together.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
+        <a class="btn btn-ghost" href="#whats-included">What's included</a>
+      </div>
+      <div class="facts">
+        <div><small>Where</small><strong>Halifax, NS</strong></div>
+        <div><small>When</small><strong>May to August 2027</strong></div>
+        <div><small>Spots</small><strong>32 players</strong></div>
+        <div><small>Registration</small><strong>Waitlist hears first</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="whats-included">
+    <div class="wrap">
+      <div class="eyebrow">What's included</div>
+      <h2 class="display">One summer, four parts</h2>
+      <p class="lead">Each part builds on the last, so players finish the summer stronger, faster and more confident than they started.</p>
+      <div class="grid4">
+        <div class="topic"><div class="num">01</div><h3>Athlete Days</h3><p>Monthly off-ice Saturdays in May, June and July. Mindset talk, training stations run by Halifax Mooseheads players, and a ball hockey game to finish.</p></div>
+        <div class="topic"><div class="num">02</div><h3>Summer home program</h3><p>Skill drills and a speed workout players can do at home between Athlete Days, so the work keeps going all summer.</p></div>
+        <div class="topic"><div class="num">03</div><h3>August camp</h3><p>A mental toughness meeting and four evening ice times to get back on the ice sharp and ready for the season.</p></div>
+        <div class="topic"><div class="num">04</div><h3>Monthly accountability</h3><p>Optional one-on-one check-ins with Braeden each month to keep players on track with their goals.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap why">
+      <div class="copy">
+        <div class="eyebrow">Why this camp</div>
+        <h2 class="display">Kids are on the ice too much in summer</h2>
+        <p>Most summers are one ice time after another. Players get tired, bored and don't get any faster or stronger off the ice.</p>
+        <p>This camp flips that. Train like an athlete from May to July, rest your legs from the ice, and come back in August hungry. It's for everyday players who want to get better and stay active, not just the top kids.</p>
+        <p>Run by Braeden MacPhee (Braemac Coach), former Halifax Mooseheads player and current UNB Reds player, with help from Halifax Mooseheads players.</p>
+      </div>
+      <div class="quote">Train like an athlete.<br><span>Come back in August hungry.</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="waitlist" style="padding:0">
+    <div class="formwrap">
+      <div class="eyebrow" style="text-align:center">Join the waitlist</div>
+      <h2 class="display">Get first access</h2>
+      <p>Only 32 spots. Waitlist families hear about dates, pricing and registration before it's posted anywhere else.</p>
+
+      <div class="msg" id="form-msg" role="status" aria-live="polite"></div>
+
+      <form id="waitlist-form" action="https://formspree.io/f/mkjrdejn" method="POST">
+        <input type="hidden" name="_subject" value="New signup: Summer Camp 2027 waitlist">
+        <input type="hidden" name="signup_type" value="Summer Camp 2027 waitlist">
+        <div class="row">
+          <div class="field">
+            <label class="lbl" for="parent_name">Parent name</label>
+            <input type="text" id="parent_name" name="parent_name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label class="lbl" for="email">Parent email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label class="lbl" for="player_name">Player name</label>
+            <input type="text" id="player_name" name="player_name" required>
+          </div>
+          <div class="field">
+            <label class="lbl" for="birth_year">Player birth year</label>
+            <select id="birth_year" name="birth_year" required>
+              <option value="">Choose one</option>
+              <option>2010</option><option>2011</option><option>2012</option><option>2013</option>
+              <option>2014</option><option>2015</option><option>2016</option><option>2017</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label class="lbl" for="team">Current team</label>
+          <div class="hint">Optional</div>
+          <input type="text" id="team" name="team">
+        </div>
+        <fieldset>
+          <legend class="lbl">What are you most interested in?</legend>
+          <label class="choice"><input type="radio" name="interest" value="Summer Pass (full summer)" required> The full summer (Athlete Days, home program and August camp)</label>
+          <label class="choice"><input type="radio" name="interest" value="Summer Pass + monthly accountability"> The full summer plus monthly one-on-one accountability</label>
+          <label class="choice"><input type="radio" name="interest" value="Just the August camp"> Just the August camp</label>
+          <label class="choice"><input type="radio" name="interest" value="Not sure yet"> Not sure yet</label>
+        </fieldset>
+        <div class="field">
+          <label class="lbl" for="message">Anything you want Braeden to know?</label>
+          <div class="hint">Optional</div>
+          <textarea id="message" name="message"></textarea>
+        </div>
+        <button type="submit" id="submit-btn">Join the waitlist</button>
+        <p class="note">No payment now. You'll get an email when registration opens.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Braemac Coaching &middot; Halifax, NS</span>
+    <span>Questions? <a href="mailto:braemac21@gmail.com">braemac21@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('waitlist-form');
+  var msg = document.getElementById('form-msg');
+  var btn = document.getElementById('submit-btn');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error('bad');
+        form.reset();
+        form.style.display = 'none';
+        msg.className = 'msg ok';
+        msg.textContent = "You're on the waitlist. We'll email you first when registration opens.";
+      })
+      .catch(function () {
+        msg.className = 'msg bad';
+        msg.textContent = 'Something went wrong. Please try again, or email braemac21@gmail.com.';
+        btn.disabled = false;
+        btn.textContent = 'Join the waitlist';
+      })
+      .finally(function () { msg.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+  });
+})();
+</script>
+</body>
+</html>
