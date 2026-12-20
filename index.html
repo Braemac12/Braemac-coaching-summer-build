@@ -45,6 +45,17 @@ header.top { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-b
 .topic .num { font-family: Oswald, sans-serif; font-size: 32px; color: var(--accent); margin-bottom: 10px; }
 .topic h3 { margin: 0 0 8px; font-size: 19px; color: #fff; }
 .topic p { margin: 0; color: var(--muted); font-size: 16px; }
+.day { display: flex; flex-direction: column; gap: 16px; }
+.part { display: flex; gap: 24px; align-items: flex-start; background: var(--card); border-radius: 12px; padding: 28px; }
+.part > .num { font-family: Oswald, sans-serif; font-size: 36px; line-height: 1; color: var(--accent); flex: none; width: 52px; }
+.part > div:last-child { flex: 1; min-width: 0; }
+.part h3 { margin: 0 0 6px; font-size: 21px; color: #fff; }
+.part p { margin: 0; color: var(--muted); font-size: 16px; }
+.stations { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 18px; }
+.station { display: flex; gap: 12px; align-items: center; background: var(--bg); border: 1px solid var(--line2); border-radius: 10px; padding: 14px 16px; color: #fff; font-weight: 600; font-size: 16px; }
+.station b { font-family: Oswald, sans-serif; color: var(--accent); font-size: 20px; }
+.station em { display: block; font-style: normal; font-weight: 400; color: var(--muted); font-size: 14px; }
+@media (max-width: 600px) { .part { flex-direction: column; gap: 10px; padding: 22px; } }
 .why { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
 .why .copy { flex: 999 1 420px; min-width: 0; }
 .why .copy p { margin: 0 0 16px; color: var(--soft); font-size: 18px; }
@@ -88,17 +99,18 @@ footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap
 <main>
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow">Summer 2027 &middot; Halifax</div>
+      <div class="eyebrow">Summer 2027 &middot; Halifax &middot; Players going into U13</div>
       <h1 class="display">Braemac Summer Build</h1>
-      <p>A summer built to make players better without living on the ice. Off-ice Athlete Days from May to July, then an August camp back on the ice to put it all together.</p>
+      <p>A summer built to make players better without living on the ice. Off-ice Athlete Days from May to July, then an August camp back on the ice to put it all together. Open only to players going into U13 for the 2027-28 season.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
         <a class="btn btn-ghost" href="#whats-included">What's included</a>
       </div>
       <div class="facts">
+        <div><small>Who</small><strong>Players going into U13</strong></div>
         <div><small>Where</small><strong>Halifax, NS</strong></div>
         <div><small>When</small><strong>May to August 2027</strong></div>
-        <div><small>Spots</small><strong>32 players</strong></div>
+        <div><small>Spots</small><strong>28 players</strong></div>
         <div><small>Registration</small><strong>Waitlist hears first</strong></div>
       </div>
     </div>
@@ -107,13 +119,38 @@ footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap
   <section class="band" id="whats-included">
     <div class="wrap">
       <div class="eyebrow">What's included</div>
-      <h2 class="display">One summer, four parts</h2>
+      <h2 class="display">Athlete Days</h2>
+      <p class="lead">One off-ice Saturday a month in May, June and July. Every Athlete Day runs the same way.</p>
+      <div class="day">
+        <div class="part">
+          <div class="num">01</div>
+          <div><h3>Mentorship from Braeden MacPhee</h3><p>The mental side of the game: confidence, consistency and the work it takes to reach your goals.</p></div>
+        </div>
+        <div class="part">
+          <div class="num">02</div>
+          <div>
+            <h3>4 stations on the dry floor</h3>
+            <p>Players rotate through all four in small groups.</p>
+            <div class="stations">
+              <div class="station"><b>A</b><span>Skills session</span></div>
+              <div class="station"><b>B</b><span>Balance and coordination</span></div>
+              <div class="station"><b>C</b><span>Training and testing</span></div>
+              <div class="station"><b>D</b><span>Activity <em>(soccer, dodgeball, wiffle ball, etc.)</em></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="part">
+          <div class="num">03</div>
+          <div><h3>Ball hockey game</h3><p>Every Athlete Day finishes with a game.</p></div>
+        </div>
+      </div>
+
+      <h2 class="display" style="margin-top:72px">The rest of the summer</h2>
       <p class="lead">Each part builds on the last, so players finish the summer stronger, faster and more confident than they started.</p>
       <div class="grid4">
-        <div class="topic"><div class="num">01</div><h3>Athlete Days</h3><p>Monthly off-ice Saturdays in May, June and July. Mindset talk, training stations run by Halifax Mooseheads players, and a ball hockey game to finish.</p></div>
-        <div class="topic"><div class="num">02</div><h3>Summer home program</h3><p>Skill drills and a speed workout players can do at home between Athlete Days, so the work keeps going all summer.</p></div>
-        <div class="topic"><div class="num">03</div><h3>August camp</h3><p>A mental toughness meeting and four evening ice times to get back on the ice sharp and ready for the season.</p></div>
-        <div class="topic"><div class="num">04</div><h3>Monthly accountability</h3><p>Optional one-on-one check-ins with Braeden each month to keep players on track with their goals.</p></div>
+        <div class="topic"><div class="num">+</div><h3>Summer home program</h3><p>Skill drills and a speed workout players can do at home between Athlete Days, so the work keeps going all summer.</p></div>
+        <div class="topic"><div class="num">+</div><h3>August camp</h3><p>A mental toughness meeting to kick off four evening ice times, so players get back on the ice sharp and ready for the season.</p></div>
+        <div class="topic"><div class="num">+</div><h3>Monthly accountability</h3><p>Optional one-on-one check-ins with Braeden each month to keep players on track with their goals.</p></div>
       </div>
     </div>
   </section>
@@ -124,8 +161,9 @@ footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap
         <div class="eyebrow">Why the Summer Build</div>
         <h2 class="display">Kids are on the ice too much in summer</h2>
         <p>Most summers are one ice time after another. Players get tired, bored and don't get any faster or stronger off the ice.</p>
-        <p>The Summer Build flips that. Train like an athlete from May to July, rest your legs from the ice, and come back in August hungry. It's for everyday players who want to get better and stay active, not just the top kids.</p>
-        <p>Run by Braeden MacPhee (Braemac Coach), former Halifax Mooseheads player and current UNB Reds player, with help from Halifax Mooseheads players.</p>
+        <p>The Summer Build flips that. Train like an athlete from May to July, get off the ice, and come back in August hungry.</p>
+        <p>It's for players who want to get better this summer and continue to grow their game for years to come.</p>
+        <p>Run by Braeden MacPhee (Braemac Coach), former Halifax Mooseheads player and current UNB Reds player.</p>
       </div>
       <div class="quote">Train like an athlete.<br><span>Come back in August hungry.</span></div>
     </div>
@@ -135,7 +173,7 @@ footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap
     <div class="formwrap">
       <div class="eyebrow" style="text-align:center">Join the waitlist</div>
       <h2 class="display">Get first access</h2>
-      <p>Only 32 spots. Waitlist families hear about dates, pricing and registration before it's posted anywhere else.</p>
+      <p>Only 28 spots, for players going into U13. Waitlist families hear about dates, pricing and registration before it's posted anywhere else.</p>
 
       <div class="msg" id="form-msg" role="status" aria-live="polite"></div>
 
@@ -159,18 +197,27 @@ footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap
           </div>
           <div class="field">
             <label class="lbl" for="birth_year">Player birth year</label>
+            <div class="hint">Going into U13 in 2027-28 means born in 2015 or 2016</div>
             <select id="birth_year" name="birth_year" required>
               <option value="">Choose one</option>
-              <option>2010</option><option>2011</option><option>2012</option><option>2013</option>
-              <option>2014</option><option>2015</option><option>2016</option><option>2017</option>
-              <option>Other</option>
+              <option>2015</option><option>2016</option>
             </select>
           </div>
         </div>
-        <div class="field">
-          <label class="lbl" for="team">Current team</label>
-          <div class="hint">Optional</div>
-          <input type="text" id="team" name="team">
+        <div class="row">
+          <div class="field">
+            <label class="lbl" for="level">Level this season</label>
+            <select id="level" name="level" required>
+              <option value="">Choose one</option>
+              <option>AAA</option><option>AA</option><option>A</option><option>B</option><option>C</option>
+              <option>House league / Rec</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="lbl" for="team">Current team</label>
+            <div class="hint">Optional</div>
+            <input type="text" id="team" name="team">
+          </div>
         </div>
         <fieldset>
           <legend class="lbl">What are you most interested in?</legend>
