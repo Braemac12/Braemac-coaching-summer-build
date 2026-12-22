@@ -36,6 +36,13 @@ header.top { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-b
 .hero h1 { font-weight: 700; font-size: clamp(46px, 6.5vw, 84px); line-height: 0.98; margin: 20px 0 28px; max-width: 900px; }
 .hero p { font-size: 20px; max-width: 640px; margin: 0 0 40px; color: var(--soft); }
 .ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 56px; }
+.hero-top { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; margin-bottom: 56px; }
+.hero-text { flex: 999 1 480px; min-width: 0; }
+.hero-text .ctas { margin-bottom: 0; }
+.hero-img { flex: 1 1 260px; max-width: 320px; margin: 0 auto; text-align: center; }
+.hero-img img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--line2); }
+.hero-img span { display: block; margin-top: 10px; font-size: 13px; color: var(--label); }
+@media (max-width: 760px) { .hero-img { order: -1; max-width: 200px; margin: 0; text-align: left; } .hero-top { gap: 24px; } }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .facts div { background: var(--panel); padding: 20px 22px; box-shadow: 0 0 0 1px var(--line); }
 .facts small { display: block; font-size: 13px; color: var(--label); text-transform: uppercase; letter-spacing: 0.08em; }
@@ -123,12 +130,20 @@ src="https://www.facebook.com/tr?id=1168125082877765&ev=PageView&noscript=1"
 <main>
   <section class="hero">
     <div class="wrap">
+      <div class="hero-top">
+      <div class="hero-text">
       <div class="eyebrow">Summer 2027 &middot; Halifax &middot; 2015 and 2016 birth years</div>
       <h1 class="display">Braemac Summer Build</h1>
       <p>A summer built to make players better without living on the ice. Off-ice Athlete Days one Sunday a month from May to July, then Sunday skates in August to get ready for tryouts. Open only to players born in 2015 and 2016.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
         <a class="btn btn-ghost" href="#whats-included">What's included</a>
+      </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://braemac-workshop.vercel.app/braeden.jpg" alt="Braeden MacPhee in his Halifax Mooseheads jersey" width="840" height="776">
+        <span>Braeden MacPhee &middot; former Halifax Mooseheads player</span>
+      </div>
       </div>
       <div class="facts">
         <div><small>Who</small><strong>2015 and 2016 births</strong></div>
