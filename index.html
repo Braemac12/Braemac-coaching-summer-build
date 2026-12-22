@@ -57,6 +57,12 @@ header.top { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-b
 .station b { font-family: Oswald, sans-serif; color: var(--accent); font-size: 20px; }
 .station em { display: block; font-style: normal; font-weight: 400; color: var(--muted); font-size: 14px; }
 @media (max-width: 600px) { .part { flex-direction: column; gap: 10px; padding: 22px; } }
+.video-row { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; margin-top: 56px; }
+.video-box { flex: 0 1 340px; margin: 0 auto; }
+.video-box video { width: 100%; aspect-ratio: 9 / 16; display: block; border-radius: 16px; border: 1px solid var(--line2); background: #000; }
+.video-copy { flex: 999 1 380px; min-width: 0; }
+.video-copy p { color: var(--soft); font-size: 18px; margin: 0 0 16px; }
+.video-copy p.muted { color: var(--muted); font-size: 16px; margin-bottom: 28px; }
 .why { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
 .why .copy { flex: 999 1 420px; min-width: 0; }
 .why .copy p { margin: 0 0 16px; color: var(--soft); font-size: 18px; }
@@ -130,6 +136,20 @@ src="https://www.facebook.com/tr?id=1168125082877765&ev=PageView&noscript=1"
         <div><small>When</small><strong>Sundays, May to August 2027</strong></div>
         <div><small>Spots</small><strong>32 players</strong></div>
         <div><small>Registration</small><strong>Waitlist hears first</strong></div>
+      </div>
+      <div class="video-row">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" poster="summer-build-poster.jpg">
+            <source src="summer-build.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="video-copy">
+          <div class="eyebrow">Hear it from Braeden</div>
+          <h2 class="display">The Summer Build in 3 minutes</h2>
+          <p>Braeden explains why kids are on the ice too much in summer and how the Summer Build is set up to help players get better.</p>
+          <p class="muted">No time to watch? Everything in the video is laid out below.</p>
+          <a class="btn btn-ghost" href="#whats-included">See the details</a>
+        </div>
       </div>
     </div>
   </section>
